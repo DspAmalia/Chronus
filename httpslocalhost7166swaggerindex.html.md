@@ -65,13 +65,5 @@ Secret: GOCSPX-lIr-7kNEFEH5M8Xm5rV\_xsG4LeRD
 
 
 
-7\. Răspuns la invitații (Accept / Decline / Tentative): Când un coleg este invitat la o ședință, să poată confirma participarea, iar organizatorul să vadă statusul fiecărui invitat.
-
-
-
-8\. Notă / recapitulare după ședință (Meeting Notes \& Action Items): După încheierea unui meeting, să se poată salva notițe sau task-uri rezultate direct din ședință.
-
-
-
 
 
